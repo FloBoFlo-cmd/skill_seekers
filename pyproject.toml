@@ -65,7 +65,7 @@ mcp = [
     "httpx>=0.28.1",
     "httpx-sse>=0.4.3",
     "uvicorn>=0.38.0",
-    "starlette>=0.48.0",
+    "starlette>=1.0.1",
     "sse-starlette>=3.0.2",
 ]
 
@@ -92,7 +92,7 @@ all = [
     "httpx>=0.28.1",
     "httpx-sse>=0.4.3",
     "uvicorn>=0.38.0",
-    "starlette>=0.48.0",
+    "starlette>=1.0.1",
     "sse-starlette>=3.0.2",
     "google-generativeai>=0.8.0",
     "openai>=1.0.0",
